@@ -1,4 +1,4 @@
-# Instrukcja dla  kursanta — Terraform + GitHub Copilot na Azure
+# Instrukcja dla  kursanta  — Terraform + GitHub Copilot na Azure
 
 Masz własną, odizolowaną demo w Azure: jedną grupę zasobów (resource group) i tożsamość,
 która ma prawo tworzyć zasoby **wyłącznie** w tej grupie. Poniżej krok po kroku, jak zacząć.
