@@ -3,7 +3,7 @@ name: Codex PR review
 on:
   pull_request:
     branches: [main]
-# Trigger this workflow on pull requests to the main branch
+# Trigger this workflow on pull requests to the   main branch
 concurrency:
   group: codex-review-${{ github.event.pull_request.number }}
   cancel-in-progress: true
